@@ -1,0 +1,64 @@
+%---------------------------------------------------------------------
+% LaTeX Cover Letter Template
+% Author: Andres Hung
+% License: MIT
+%---------------------------------------------------------------------
+
+\documentclass[letterpaper,11pt]{letter}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx}
+\usepackage{lipsum}
+\usepackage{parskip}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+% Ensure that generated PDF is machine readable/ATS parsable
+\pdfgentounicode=1
+
+% Make closing and signature left-aligned
+\setlength{\longindentation}{0\textwidth}
+
+% SIGNATURE
+%---------------------------------------------------------------------
+\signature{
+\vspace{-30pt}
+\includegraphics[width=2cm]{example-image} \\
+Andres Hung
+}
+
+% ADDRESS
+%---------------------------------------------------------------------
+\address{
+  Street \\
+  City, State, Country \\
+  \href{tel:+5016337329}{\faIcon{whatsapp} (+501) 633--7329} \\
+  \href{mailto:andres.hung@outlook.com.com}{\faIcon{envelope} andres.hung@outlook.com} \\
+  \href{https://www.linkedin.com/in/andreshungbz/}{\faIcon{linkedin} linkedin.com/in/andreshungbz}
+}
+
+% LETTER BODY
+%---------------------------------------------------------------------
+\begin{document}
+
+% Recipient Address
+\begin{letter}{
+  Recipient \\
+  Department \\
+  Organization \\
+  Street \\
+  City, State, Country
+}
+
+% Opening
+\opening{Dear Sir or Madam,}
+
+% Body
+\lipsum[1-3]
+
+% Closing
+\closing{Regards,}
+
+\end{letter}
+\end{document}
